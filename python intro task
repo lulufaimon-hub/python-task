@@ -1,0 +1,72 @@
+
+#1.create identifier with string
+a="welcome"
+print(a)
+#2.create identifier with float
+b=20.50
+print(b)
+#3.create identifier with integer
+c=10
+print(c)
+#4.try out naming rules
+
+#2age=5(no num in first place)
+#@five=6(no special characters in first place)
+#help=7(no keywords)
+my_name="lulufa"
+age5=5
+#5.convert int to float
+a=20
+b=float(a)
+print(b)
+#6.convert float to string
+c=20.15
+d=str(c)
+print(d+d)
+#7.convert float to int
+e=20.90
+f=int(e)
+print(f)
+#8.try out arithmetic operator
+a=int(input("enter any num: "))
+b=int(input("enter any num: "))
+print(a+b)
+print(a-b)
+print(a*b)
+print(a%b)
+print(a/b)
+print(a//b)
+#9.try out comparision operator
+c=int(input("enter any num: "))
+d=int(input("enter any num: "))
+print(c==d)
+print(c>=d)
+print(c<=d)
+print(c!=d)
+#10.try out logical operator
+e="imon"
+f="imon"
+print(e and f)
+print(e or f)
+print(not e)
+#11. add two strings
+g="good"
+h="luck"
+print(g+h)
+#12. add two integers
+i=70
+j=30
+print(i+j)
+#13.add integer and string
+k=20
+l="good"
+print(k+str(l))
+#14.multiply integer and string
+m=20
+n="good"
+print(m*n)
+#15.convert string to integer
+o="1356"
+p=int(o)
+print(p+p)
+
